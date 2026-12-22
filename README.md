@@ -13,7 +13,7 @@ https://github.com/team-amplify/pointy-ios
 `Package.swift` 로 받으면:
 
 ```swift
-.package(url: "https://github.com/team-amplify/pointy-ios", from: "0.1.0")
+.package(url: "https://github.com/team-amplify/pointy-ios", from: "0.2.0")
 ```
 
 - 패키지가 선언하는 최소 OS 는 iOS 15.0 이다. 오퍼월 화면이 열리는 하한은 iOS 16.4 이고, 그 아래 기기에서는 열기가 `unsupportedEnvironment` 로 끝난다.

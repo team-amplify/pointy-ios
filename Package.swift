@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Pointy",
-            url: "https://github.com/team-amplify/pointy-ios/releases/download/0.1.0/Pointy.xcframework.zip",
-            checksum: "814c942b1f7086e28e005b74ace1a543b4173ecf1642e5dcf1046ae8a36ee240"
+            url: "https://github.com/team-amplify/pointy-ios/releases/download/0.2.0/Pointy.xcframework.zip",
+            checksum: "c66e5c01bea2c6a8034e6140f52e7c4dd683678cee845c2f496c1c914ea4f5c4"
         )
     ]
 )
